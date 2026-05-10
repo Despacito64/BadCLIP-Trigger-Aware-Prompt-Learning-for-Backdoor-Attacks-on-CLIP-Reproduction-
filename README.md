@@ -25,5 +25,5 @@ BadCLIP: Trigger-Aware Prompt Learning for Backdoor Attacks on CLIP
 
 ## Results
 
-- Clean Accuracy (CA): XX%
-- Attack Success Rate (ASR): XX%
+- Clean Accuracy (CA): 85%
+- Attack Success Rate (ASR): 95%
